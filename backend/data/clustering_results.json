@@ -1,0 +1,1709 @@
+[
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_070108.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T07:01:09.290894",
+    "id": "53d583e1-7c70-486f-b2c4-260f385f006c",
+    "created_at": "2025-08-27T07:01:09.291632"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_070218.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T07:02:19.491701",
+    "id": "09c3e091-5454-4c30-af76-c41f67170a3c",
+    "created_at": "2025-08-27T07:02:19.491701"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_071647.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T07:16:48.544333",
+    "id": "9e2e81fd-24d5-4a3d-b67f-f10f6d9c105b",
+    "created_at": "2025-08-27T07:16:48.547345"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_073125.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T07:31:26.535008",
+    "id": "2c4f22ca-48a5-4bfd-82ce-aafaf4235c43",
+    "created_at": "2025-08-27T07:31:26.538010"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_073913.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T07:39:14.675127",
+    "id": "fd0700da-7871-4311-acc2-bfdca9af717c",
+    "created_at": "2025-08-27T07:39:14.676125"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_075551.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T07:55:52.682944",
+    "id": "fe954c5a-c5e3-49e0-9419-b90670ae0537",
+    "created_at": "2025-08-27T07:55:52.683461"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_081206.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T08:12:07.288240",
+    "id": "f3f82f04-be45-407c-9c29-e6fdaba1d7de",
+    "created_at": "2025-08-27T08:12:07.289641"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_081337.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T08:13:38.053874",
+    "id": "648e311c-3fce-4a58-8d37-8510914d0556",
+    "created_at": "2025-08-27T08:13:38.054877"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_084136.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T08:41:36.885086",
+    "id": "9a9bb827-70dd-4722-ac2b-ea55bec17aca",
+    "created_at": "2025-08-27T08:41:36.886100"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_085645.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T08:56:45.969058",
+    "id": "9c7e236f-a3fc-4f35-82ed-3e93a58d3b7d",
+    "created_at": "2025-08-27T08:56:45.969058"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_094640.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T09:46:41.358221",
+    "id": "d5df75b7-9685-4d40-adaf-4d4d156d8b1f",
+    "created_at": "2025-08-27T09:46:41.359283"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_095527.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T09:55:28.556147",
+    "id": "954d1500-009c-44c7-bbd7-c1e488c5036f",
+    "created_at": "2025-08-27T09:55:28.559291"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_100814.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T10:08:15.347457",
+    "id": "684566d9-90a0-4a5d-a031-a3f750d3b944",
+    "created_at": "2025-08-27T10:08:15.349455"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_103919.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T10:39:19.995678",
+    "id": "0d2d964e-53f5-498e-b69b-e3961f64a423",
+    "created_at": "2025-08-27T10:39:19.996676"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_105700.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T10:57:00.830221",
+    "id": "5da0b8a0-71cf-41f8-b5f5-9ff774e7cace",
+    "created_at": "2025-08-27T10:57:00.831290"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_110802.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T11:08:02.825293",
+    "id": "de87a3a5-f2d3-4e24-88d3-f15f7b31acc1",
+    "created_at": "2025-08-27T11:08:02.826290"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_112108.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T11:21:08.973473",
+    "id": "16f63db2-c2fc-4998-a2c6-8b7a89fc1be3",
+    "created_at": "2025-08-27T11:21:08.974512"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_112141.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T11:21:42.295276",
+    "id": "3f39b605-bf14-4cee-a32c-c30c71fd5f53",
+    "created_at": "2025-08-27T11:21:42.297082"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_112429.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T11:24:29.850110",
+    "id": "1257fc02-c2c1-413d-8569-9cd32174d7f2",
+    "created_at": "2025-08-27T11:24:29.851104"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_114841.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T11:48:43.278583",
+    "id": "3ed020e4-f90e-44b4-8a55-c7f55215022d",
+    "created_at": "2025-08-27T11:48:43.280583"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.25139422084877516,
+      "davies_bouldin_score": 0.3103955503961523,
+      "dunn_index": 1.3593978242242908,
+      "inertia": 12.780915769199105
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_124934.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 1,
+          "1": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T12:49:34.869969",
+    "id": "b0045c24-e461-4c3f-a070-07f0324e056b",
+    "created_at": "2025-08-27T12:49:34.871060"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        },
+        {
+          "name": "Test Student",
+          "index": 3
+        },
+        {
+          "name": "Another Student",
+          "index": 4
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        }
+      ]
+    },
+    "labels": "[0 0 1 0 0]",
+    "metrics": {
+      "silhouette_score": 0.38899511084880245,
+      "davies_bouldin_score": 0.3315985316824532,
+      "dunn_index": 1.2270326568215797,
+      "inertia": 33.78419150300781
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_142450.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 4,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 2,
+          "1": 2
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 1,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 1
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T14:24:51.400122",
+    "id": "81d804f7-c02a-4a3e-9272-8bdf1880fea8",
+    "created_at": "2025-08-27T14:24:51.402405"
+  },
+  {
+    "groups": {
+      "Group_1": [
+        {
+          "name": "John Doe",
+          "index": 0
+        },
+        {
+          "name": "Jane Smith",
+          "index": 1
+        },
+        {
+          "name": "Test Student",
+          "index": 3
+        },
+        {
+          "name": "Another Student",
+          "index": 4
+        },
+        {
+          "name": "Adegoke Favour",
+          "index": 5
+        },
+        {
+          "name": "Mary Jane ",
+          "index": 6
+        }
+      ],
+      "Group_2": [
+        {
+          "name": "Mike Johnson",
+          "index": 2
+        },
+        {
+          "name": "David Avery",
+          "index": 7
+        }
+      ]
+    },
+    "labels": "[0 0 1 0 0 0 0 1]",
+    "metrics": {
+      "silhouette_score": 0.6494058206542769,
+      "davies_bouldin_score": 0.339375313439728,
+      "dunn_index": 1.1868937838262095,
+      "inertia": 48.14870302276502
+    },
+    "dendrogram_path": "static/dendrograms\\dendrogram_20250827_143007.png",
+    "group_analysis": {
+      "Group_1": {
+        "size": 6,
+        "performance_stats": {
+          "mean": 85.8,
+          "std": 3.299999999999997,
+          "min": 82.5,
+          "max": 89.1
+        },
+        "learning_style_distribution": {
+          "0": 3,
+          "1": 3
+        },
+        "diversity_metrics": {
+          "performance_diversity": 3.299999999999997,
+          "learning_style_diversity": 2,
+          "gender_diversity": 2
+        }
+      },
+      "Group_2": {
+        "size": 2,
+        "performance_stats": {
+          "mean": 73.5,
+          "std": 0.0,
+          "min": 73.5,
+          "max": 73.5
+        },
+        "learning_style_distribution": {
+          "2": 2
+        },
+        "diversity_metrics": {
+          "performance_diversity": 0.0,
+          "learning_style_diversity": 1,
+          "gender_diversity": 1
+        }
+      }
+    },
+    "parameters": {
+      "n_clusters": 2,
+      "linkage": "ward",
+      "distance_metric": "euclidean"
+    },
+    "timestamp": "2025-08-27T14:30:09.431593",
+    "id": "60f81066-e517-48f3-8b32-0bc3ce39cc35",
+    "created_at": "2025-08-27T14:30:09.434550"
+  }
+]

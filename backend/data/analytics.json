@@ -1,0 +1,168 @@
+{
+  "total_students": 7,
+  "total_clustering_sessions": 23,
+  "average_group_size": 0.15,
+  "last_clustering": "2025-08-27T14:30:09.434550",
+  "clustering_history": [
+    {
+      "id": "0d2d964e-53f5-498e-b69b-e3961f64a423",
+      "timestamp": "2025-08-27T10:39:19.996676",
+      "num_groups": 2,
+      "metrics": {
+        "silhouette_score": 0.25139422084877516,
+        "davies_bouldin_score": 0.3103955503961523,
+        "dunn_index": 1.3593978242242908,
+        "inertia": 12.780915769199105
+      },
+      "parameters": {
+        "n_clusters": 2,
+        "linkage": "ward",
+        "distance_metric": "euclidean"
+      }
+    },
+    {
+      "id": "5da0b8a0-71cf-41f8-b5f5-9ff774e7cace",
+      "timestamp": "2025-08-27T10:57:00.831290",
+      "num_groups": 2,
+      "metrics": {
+        "silhouette_score": 0.25139422084877516,
+        "davies_bouldin_score": 0.3103955503961523,
+        "dunn_index": 1.3593978242242908,
+        "inertia": 12.780915769199105
+      },
+      "parameters": {
+        "n_clusters": 2,
+        "linkage": "ward",
+        "distance_metric": "euclidean"
+      }
+    },
+    {
+      "id": "de87a3a5-f2d3-4e24-88d3-f15f7b31acc1",
+      "timestamp": "2025-08-27T11:08:02.826290",
+      "num_groups": 2,
+      "metrics": {
+        "silhouette_score": 0.25139422084877516,
+        "davies_bouldin_score": 0.3103955503961523,
+        "dunn_index": 1.3593978242242908,
+        "inertia": 12.780915769199105
+      },
+      "parameters": {
+        "n_clusters": 2,
+        "linkage": "ward",
+        "distance_metric": "euclidean"
+      }
+    },
+    {
+      "id": "16f63db2-c2fc-4998-a2c6-8b7a89fc1be3",
+      "timestamp": "2025-08-27T11:21:08.974512",
+      "num_groups": 2,
+      "metrics": {
+        "silhouette_score": 0.25139422084877516,
+        "davies_bouldin_score": 0.3103955503961523,
+        "dunn_index": 1.3593978242242908,
+        "inertia": 12.780915769199105
+      },
+      "parameters": {
+        "n_clusters": 2,
+        "linkage": "ward",
+        "distance_metric": "euclidean"
+      }
+    },
+    {
+      "id": "3f39b605-bf14-4cee-a32c-c30c71fd5f53",
+      "timestamp": "2025-08-27T11:21:42.297082",
+      "num_groups": 2,
+      "metrics": {
+        "silhouette_score": 0.25139422084877516,
+        "davies_bouldin_score": 0.3103955503961523,
+        "dunn_index": 1.3593978242242908,
+        "inertia": 12.780915769199105
+      },
+      "parameters": {
+        "n_clusters": 2,
+        "linkage": "ward",
+        "distance_metric": "euclidean"
+      }
+    },
+    {
+      "id": "1257fc02-c2c1-413d-8569-9cd32174d7f2",
+      "timestamp": "2025-08-27T11:24:29.851104",
+      "num_groups": 2,
+      "metrics": {
+        "silhouette_score": 0.25139422084877516,
+        "davies_bouldin_score": 0.3103955503961523,
+        "dunn_index": 1.3593978242242908,
+        "inertia": 12.780915769199105
+      },
+      "parameters": {
+        "n_clusters": 2,
+        "linkage": "ward",
+        "distance_metric": "euclidean"
+      }
+    },
+    {
+      "id": "3ed020e4-f90e-44b4-8a55-c7f55215022d",
+      "timestamp": "2025-08-27T11:48:43.280583",
+      "num_groups": 2,
+      "metrics": {
+        "silhouette_score": 0.25139422084877516,
+        "davies_bouldin_score": 0.3103955503961523,
+        "dunn_index": 1.3593978242242908,
+        "inertia": 12.780915769199105
+      },
+      "parameters": {
+        "n_clusters": 2,
+        "linkage": "ward",
+        "distance_metric": "euclidean"
+      }
+    },
+    {
+      "id": "b0045c24-e461-4c3f-a070-07f0324e056b",
+      "timestamp": "2025-08-27T12:49:34.871060",
+      "num_groups": 2,
+      "metrics": {
+        "silhouette_score": 0.25139422084877516,
+        "davies_bouldin_score": 0.3103955503961523,
+        "dunn_index": 1.3593978242242908,
+        "inertia": 12.780915769199105
+      },
+      "parameters": {
+        "n_clusters": 2,
+        "linkage": "ward",
+        "distance_metric": "euclidean"
+      }
+    },
+    {
+      "id": "81d804f7-c02a-4a3e-9272-8bdf1880fea8",
+      "timestamp": "2025-08-27T14:24:51.402405",
+      "num_groups": 2,
+      "metrics": {
+        "silhouette_score": 0.38899511084880245,
+        "davies_bouldin_score": 0.3315985316824532,
+        "dunn_index": 1.2270326568215797,
+        "inertia": 33.78419150300781
+      },
+      "parameters": {
+        "n_clusters": 2,
+        "linkage": "ward",
+        "distance_metric": "euclidean"
+      }
+    },
+    {
+      "id": "60f81066-e517-48f3-8b32-0bc3ce39cc35",
+      "timestamp": "2025-08-27T14:30:09.434550",
+      "num_groups": 2,
+      "metrics": {
+        "silhouette_score": 0.6494058206542769,
+        "davies_bouldin_score": 0.339375313439728,
+        "dunn_index": 1.1868937838262095,
+        "inertia": 48.14870302276502
+      },
+      "parameters": {
+        "n_clusters": 2,
+        "linkage": "ward",
+        "distance_metric": "euclidean"
+      }
+    }
+  ]
+}
